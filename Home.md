@@ -4,6 +4,6 @@
 
 * [Technology Used and Why](https://github.com/CathalRyan96/FitnessWebApp/wiki/Technology-Used-and-Why)
 
-* [Features]https://github.com/CathalRyan96/FitnessWebApp/wiki/Features
+* [Features](https://github.com/CathalRyan96/FitnessWebApp/wiki/Features)
 
 * [Future Plans](https://github.com/CathalRyan96/FitnessWebApp/wiki/Future-Plans)
