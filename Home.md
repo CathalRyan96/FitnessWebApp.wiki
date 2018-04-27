@@ -6,4 +6,6 @@
 
 * [Features](https://github.com/CathalRyan96/FitnessWebApp/wiki/Features)
 
+* [Limitaions](https://github.com/CathalRyan96/FitnessWebApp/wiki/Limitations)
+
 * [Future Plans](https://github.com/CathalRyan96/FitnessWebApp/wiki/Future-Plans)
